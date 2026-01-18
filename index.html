@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | CSE Student</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body { background: #f4f6f8; color: #333; }
+    header { background: #0f172a; color: white; padding: 40px 20px; text-align: center; }
+    header img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid white; margin-bottom: 15px; }
+    section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+    h2 { margin-bottom: 20px; color: #0f172a; }
+    .about, .skills, .contact { background: white; padding: 30px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 10px 20px rgba(0,0,0,0.08); }
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+    .skill { background: #e5e7eb; padding: 15px; border-radius: 8px; text-align: center; font-weight: 600; }
+    .contact a { display: inline-block; margin-top: 15px; padding: 12px 25px; background: #0f172a; color: white; text-decoration: none; border-radius: 8px; }
+    .contact a:hover { background: #1e293b; }
+    footer { text-align: center; padding: 20px; background: #0f172a; color: white; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="image/sumana.jpeg" alt="Profile Image">
+    <h1>Sumana Khanam</h1>
+    <p>CSE Student | Web Developer</p>
+  </header>
+
+  <section>
+    <div class="about">
+      <h2>About Me</h2>
+      <p>
+        I am a Computer Science & Engineering (CSE) student with a strong interest in
+        web development and programming. I enjoy building modern, responsive websites
+        and learning new technologies.
+      </p>
+    </div>
+
+    <div class="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">C Programming</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">Web Design</div>
+        <div class="skill">Database</div>
+        <div class="skill">MySQL</div>
+      </div>
+    </div>
+
+    <div class="contact">
+      <h2>Contact Me</h2>
+      <p>If you want to work with me or have any questions, feel free to contact me.</p>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=msumanakhan@gmail.com" target="_blank">Send Email</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Sumana Khanam | CSE Portfolio</p>
+  </footer>
+
+</body>
+</html>
